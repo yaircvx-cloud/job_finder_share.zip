@@ -1,0 +1,19 @@
+# Auth & credentials — אסור להעלות לגיט!
+gmail_credentials.json
+gmail_token.json
+credentials.json
+*.json
+
+# Generated files
+job_report.html
+last_scan.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
